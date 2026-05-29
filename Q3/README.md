@@ -1,51 +1,40 @@
-# AI Based Travel Planner
+# Knowledge Graph Demonstration
 
 ## Objective
 
-To design an AI-based Travel Planner that generates personalized travel recommendations using a knowledge base and rule-based expert system.
+To demonstrate the creation and querying of a Knowledge Graph using NetworkX and explore tools used for Knowledge Graph development.
 
-## AI Techniques Used
+## Tool Used
 
-* Knowledge Representation
-* Rule-Based Expert System
-* Recommendation System
-* Cost Assessment
+* NetworkX
 
-## Knowledge Base
+## Knowledge Graph Structure
 
-The system stores information about:
+The Knowledge Graph contains:
 
-* Tourist Destinations
-* Tourist Attractions
-* Food Recommendations
-* Travel Types
-* Budget Information
-* Destination Ratings
+* Destinations: Goa, Hyderabad, Manali
+* Tourist Attractions: Baga Beach, Charminar, Rohtang Pass
+* Food Items: Seafood, Biryani, Siddu
+
+Relationships used:
+
+* has_attraction
+* famous_for
 
 ## Features
 
-* Recommends destinations based on user interests.
-* Matches destinations with food preferences.
-* Performs budget assessment.
-* Generates personalized tour plans.
-* Suggests attractions and travel itineraries.
+* Creates a Knowledge Graph using nodes and edges.
+* Represents destinations, attractions, and food items.
+* Allows users to query attractions and food recommendations for a destination.
+* Demonstrates graph-based knowledge representation.
 
-## Inference Rules
+## Other Tools Explored
 
-* Match destination type with user interest.
-* Match food recommendations with user preference.
-* Check whether the destination fits the user's budget.
-* Use destination ratings to improve recommendations.
-
-## Sample Destinations
-
-* Goa
-* Hyderabad
-* Delhi
-* Manali
-* Jaipur
+* RDFLib – RDF triple representation for Semantic Web applications.
+* Neo4j – Graph database using Cypher query language.
+* PyKEEN – Knowledge Graph embeddings and link prediction.
 
 ## Conclusion
 
-The AI Travel Planner uses a knowledge base and rule-based reasoning to generate personalized travel recommendations and tour plans based on user preferences and budget constraints.
+The program successfully demonstrates Knowledge Graph construction and querying using NetworkX while exploring additional tools commonly used for Knowledge Graph development.
 
